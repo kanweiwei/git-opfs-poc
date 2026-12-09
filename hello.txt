@@ -1,1 +1,0 @@
-Hello from isomorphic-git running in browser OPFS!

@@ -1,2 +1,26 @@
-# git-opfs-poc
-isomorphic-git + OPFS 浏览器内 git 可行性验证（#544149）
+# OPFS Todo
+
+A small todo application built to validate day-to-day development inside
+browser OPFS storage with `isomorphic-git`.
+
+## Stack
+
+- React 18 + TypeScript
+- Vite
+- Vitest
+
+## Scripts
+
+```bash
+pnpm install
+pnpm dev      # dev server on :5174
+pnpm build    # typecheck + production build
+pnpm test     # unit tests
+```
+
+## Why
+
+This repository is the end-to-end fixture for
+`2026-12-09-isomorphic-git-OPFS可行性验证.md`: a realistic multi-commit
+history, a feature branch, a merge, and `push`/`pull` against GitHub —
+all executed from a browser tab with no local checkout.
