@@ -1,13 +1,15 @@
 import type { Todo } from '../types'
 import { createId } from '../lib/id'
+import { loadTodos, saveTodos } from '../lib/storage'
 
 type Listener = (todos: Todo[]) => void
 
-export function createTodoStore(initial: Todo[] = []) {
+export function createTodoStore(initial: Todo[] = loadTodos()) {
   let todos: Todo[] = initial
   const listeners = new Set<Listener>()
 
   const emit = () => {
+    saveTodos(todos)
     for (const listener of listeners) listener(todos)
   }
 
